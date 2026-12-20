@@ -28,7 +28,7 @@
 <a href="guide.html">使用指南</a>
 <a href="release.html" aria-current="page">版本与验收</a>
 </nav>
-<a class="edition" href="release.html#current">0.7.0 · Codex 候选</a>
+<a class="edition" href="release.html#current">0.7.0 · SDK 0.6.6</a>
 </div>
 </header>
 <main id="main">
@@ -49,8 +49,12 @@
 <p class="lead">同一个版本号可以对应不同候选字节。这里按候选、验收和安装状态分别记录，不用测试数量替代真人体验。</p>
 </div>
 <section id="current" class="doc-section">
-<p class="eyebrow">01 / 当前快照 · 2026-10-05</p>
-<h2>0.7.0 架构重构，工程验收收尾完成。</h2>
+<p class="eyebrow">01 / 本地维护版 · 2026-12-20</p>
+<h2>Task State SDK 升级至 0.6.6</h2>
+<p>Reviewer <code>0.7.0+sdk.0.6.6</code> 沿用原有评审流程和固定影子模式。本地安装已核对 78 个文件。公开站点提供使用说明，插件包仍在本地分发。</p>
+<p>插件回归 244 项、验收与清单工具 60 项、语义检查 7 项和 SDK 契约 110 项全部通过。新 Codex 进程能绑定会话并读取状态。子代理结束事件仅在测试中回放。</p>
+<p>以下记录对应 2026 年 10 月的候选包，验收结论只适用于当时的版本。</p>
+<h3>2026-10-05 · 0.7.0 架构重构</h3>
 <div class="release-callout">
 <span class="badge good">架构工程 PASS · 宿主记录重放通过</span>
 <h3>Codex · 固定影子模式</h3>
@@ -82,7 +86,7 @@
 </tr>
 <tr>
 <th scope="row">日常安装</th>
-<td>本次网站发布未切换日常安装；使用前应独立核对安装字节，不能仅凭版本号判断。</td>
+<td>10 月网站发布未切换日常安装；使用前应独立核对安装字节，不能仅凭版本号判断。</td>
 </tr>
 <tr>
 <th scope="row">真人体验与普遍效果</th>
@@ -121,7 +125,7 @@
 </section>
 <section id="verification" class="doc-section">
 <p class="eyebrow">03 / 分候选证据</p>
-<h2>当前工程验证与历史验收分别记录。</h2>
+<h2>10 月工程验证与历史验收分别记录。</h2>
 <div class="table-scroll" role="region" tabindex="0" aria-label="分层验证证据">
 <table>
 <thead>
@@ -134,12 +138,12 @@
 <tbody>
 <tr>
 <th scope="row">组件与契约</th>
-<td>当前候选：Node 243/243；工具 60/60；语义守卫 7/7；SDK contracts 106/106；SDK 47 文件完整</td>
+<td>10 月候选：Node 243/243；工具 60/60；语义守卫 7/7；SDK contracts 106/106；SDK 47 文件完整</td>
 <td>保持原有行为的组件回归通过；独立源码差分 454 项、失败处置 160 项一致。</td>
 </tr>
 <tr>
 <th scope="row">历史宿主记录重放</th>
-<td>当前候选重放 3 组 × 3 案，共 39 项通过</td>
+<td>10 月候选重放 3 组 × 3 案，共 39 项通过</td>
 <td>30 项结果与 9 项用量来源一致；原答复为 H-synthetic，未新建模型运行或真人决定。</td>
 </tr>
 <tr>
@@ -234,8 +238,8 @@
 <p>旧候选和失败证据保留；release manifest 已绑定 74 个实际包文件，工程检查复跑通过。</p>
 </li>
 <li>
-<strong>当前完成：架构工程验收与网站更新</strong>
-<p>本次发布说明站；新候选的全新宿主 E2E、插件下载包与日常安装切换仍单独办理。</p>
+<strong>10 月完成：架构工程验收与网站更新</strong>
+<p>当时仅发布说明站，未切换日常安装。</p>
 </li>
 </ol>
 </section>

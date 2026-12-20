@@ -1,6 +1,8 @@
 # Reviewer 网站内容来源映射
 
-状态核对日期：2026-10-05（竞品资料核对日期仍为 2026-10-04）。实现基线：fc4cfe6；插件候选 0.7.0，74文件，tree digest 51bd9a9376debb1c7e8f82c17b02a632eaf89511ae08e706e82a37a59aec366e。Claude 最新复核已提交绑定，三组 evaluator 各 71/71，CP3 已关闭、manifest 已生成；日常安装未切换。
+2026-12-20 本地维护版 0.7.0+sdk.0.6.6 使用 Task State SDK 0.6.6。构建与验证记录见 docs/tasks/evidence/SDK-0.6.6-20261220/maintenance-release.json。
+
+历史状态核对日期：2026-10-05（竞品资料核对日期仍为 2026-10-04）。实现基线：fc4cfe6；插件候选 0.7.0，74文件，tree digest 51bd9a9376debb1c7e8f82c17b02a632eaf89511ae08e706e82a37a59aec366e。Claude 最新复核已提交绑定，三组 evaluator 各 71/71，CP3 已关闭、manifest 已生成；日常安装未切换。
 
 以下路径相对仓库根，正文中的术语是易读摘要，不改变产品语义。用户面统一称“你”或“Owner”；T0 原文中的 David 为单用户 Owner。
 
