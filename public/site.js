@@ -3,7 +3,7 @@ const layers={
  owner:{kicker:'决定层',title:'人保留决定权',description:'你确认标准与评审方案，并决定材料是否接受。超出成本、改变范围或跳过规定检查时，也由你作取舍。',boundary:'Agent 可以提案和解释，但不能把自己的输出写成你的决定；测试客户端答复也不能证明真人验收。',source:'产品设计 §5–6；Reviewer 入口 skill'},
  host:{kicker:'宿主层',title:'交互与身份来自 Codex',description:'Codex 执行 Agent 与独立子任务，呈现原生问题卡。SessionStart、UserPromptSubmit、SubagentStop hooks 将真实会话、项目和轨迹接入插件。Skills 告诉 Agent 如何对齐、拆分、核验和复查。',boundary:'task path 不是 UUID；插件需要可信宿主轨迹定位真实子任务。模型不得提供虚构身份或回执来解锁操作。',source:'lib/hook.mjs、workspace.mjs；skills/reviewer/SKILL.md'},
  runtime:{kicker:'领域层',title:'Reviewer 约束评审流程',description:'MCP 接收业务动作，Runtime 校验阶段、标准冻结、覆盖、子任务输入绑定和最终投影；计算复查范围、成本归属并维护账本。',boundary:'错误绑定仍拒收。0.7.0 修复候选把对齐绑定错误纳入技术失败，不降低守卫，也不扩张既有重试预算。',source:'lib/server.mjs、alignment.mjs、loop2.mjs、recheck.mjs'},
- sdk:{kicker:'通用状态层',title:'回执与恢复有持久记录',description:'Task State SDK 0.6.6 提供状态锁、日志、决定回执和调用恢复；Reviewer 负责把可信宿主输入与业务策略接到 SDK。一个进程只加载一份固定快照。',boundary:'SDK 不判断证据真假，也不替 Owner 作决定。完成记录持续写入失败时进入只读边界，不能手工修改 journal 绕过。',source:'SDK-DEPENDENCY.md；lib/native.mjs、persist.mjs、server.mjs'},
+ sdk:{kicker:'通用状态层',title:'回执与恢复有持久记录',description:'Task State SDK 0.7.0 提供状态锁、日志、决定回执和调用恢复；Reviewer 负责把可信宿主输入与业务策略接到 SDK。一个进程只加载一份固定快照。',boundary:'SDK 不判断证据真假，也不替 Owner 作决定。完成记录持续写入失败时进入只读边界，不能手工修改 journal 绕过。',source:'SDK-DEPENDENCY.md；lib/native.mjs、persist.mjs、server.mjs'},
  storage:{kicker:'持久层',title:'业务 head 与可读副本分开',description:'项目 .reviewer 保存评审快照、对象、thread 索引和 Markdown 产物；reviewer/v1 状态根保存 SDK 状态和标准账本。head 指向当前已提交业务版本。',boundary:'未提交对象不当作当前结果；Markdown 可重建。旧工作区不自动迁移，新旧包不能同时写入同一项目。',source:'plugins/reviewer/README.md；lib/persist.mjs、ledger.mjs'}
 };
 let currentLayer='owner';let noticeTimer;

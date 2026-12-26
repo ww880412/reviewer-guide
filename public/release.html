@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Reviewer 0.7.0 的候选字节、变更、测试、Claude 复核、安装状态与已知限制。">
+<meta name="description" content="Reviewer 0.7.1 的候选字节、变更、测试、Claude 复核、安装状态与已知限制。">
 <meta name="theme-color" content="#ffffff">
 <title>版本与验收 · Reviewer</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -28,7 +28,7 @@
 <a href="guide.html">使用指南</a>
 <a href="release.html" aria-current="page">版本与验收</a>
 </nav>
-<a class="edition" href="release.html#current">0.7.0 · SDK 0.6.6</a>
+<a class="edition" href="release.html#current">0.7.1 · SDK 0.7.0</a>
 </div>
 </header>
 <main id="main">
@@ -49,10 +49,10 @@
 <p class="lead">同一个版本号可以对应不同候选字节。这里按候选、验收和安装状态分别记录，不用测试数量替代真人体验。</p>
 </div>
 <section id="current" class="doc-section">
-<p class="eyebrow">01 / 本地维护版 · 2026-12-20</p>
-<h2>Task State SDK 升级至 0.6.6</h2>
-<p>Reviewer <code>0.7.0+sdk.0.6.6</code> 沿用原有评审流程和固定影子模式。本地安装已核对 78 个文件。公开站点提供使用说明，插件包仍在本地分发。</p>
-<p>插件回归 244 项、验收与清单工具 60 项、语义检查 7 项和 SDK 契约 110 项全部通过。新 Codex 进程能绑定会话并读取状态。子代理结束事件仅在测试中回放。</p>
+<p class="eyebrow">01 / 本地维护版 · 2026-12-25</p>
+<h2>Task State SDK 升级至 0.7.0</h2>
+<p>Reviewer <code>0.7.1+sdk.0.7.0</code> 沿用原有评审流程和固定影子模式。本地安装已核对 84 个文件。公开站点提供使用说明，插件包仍在本地分发。</p>
+<p>本版修复了独立审查结果收取失败的问题。Codex 实测首次收取成功，重启后仍能读回同一结果。是否采纳由用户决定。</p>
 <p>以下记录对应 2026 年 10 月的候选包，验收结论只适用于当时的版本。</p>
 <h3>2026-10-05 · 0.7.0 架构重构</h3>
 <div class="release-callout">

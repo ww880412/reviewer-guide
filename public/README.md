@@ -1,6 +1,6 @@
 # Reviewer 发布页与使用指南
 
-这是 Reviewer 0.7.0 的产品说明网站。正式入口：https://ww880412.github.io/reviewer-guide/ 。信息结构参考 matt-pocock-plugins 的 docs/site；视觉遵循 ~/.codex/DESIGN.md，独立编写 HTML/CSS/JavaScript，无运行依赖和构建步骤。
+这是 Reviewer 0.7.1 的产品说明网站。正式入口：https://ww880412.github.io/reviewer-guide/ 。信息结构参考 matt-pocock-plugins 的 docs/site；视觉遵循 ~/.codex/DESIGN.md，独立编写 HTML/CSS/JavaScript，无运行依赖和构建步骤。
 
 ## 预览
 
